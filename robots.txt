@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://9neezeroviori.github.io/pc-index-hth-com/sitemap.xml

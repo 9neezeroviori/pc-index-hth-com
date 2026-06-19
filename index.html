@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 快速识别与使用引导</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background: #f5f9fc;
+            color: #1e2b3a;
+            line-height: 1.6;
+            padding: 0 1rem;
+        }
+        .container {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 2rem 0 3rem;
+        }
+
+        /* hero 区 */
+        .hero {
+            background: linear-gradient(145deg, #e2f0f5 0%, #cfe5ed 100%);
+            border-radius: 2rem;
+            padding: 2.8rem 2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 8px 20px rgba(0, 50, 70, 0.06);
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            color: #0b3b4a;
+        }
+        .hero h1 span {
+            color: #1d7b8c;
+            font-weight: 600;
+        }
+        .hero p {
+            max-width: 650px;
+            margin: 1.2rem auto 0;
+            font-size: 1.1rem;
+            color: #245563;
+        }
+
+        /* 网格卡片区 (优势/特点) */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.6rem;
+            margin-bottom: 3rem;
+        }
+        @media (min-width: 600px) {
+            .grid-cards {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (min-width: 880px) {
+            .grid-cards {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 1.6rem;
+            padding: 1.6rem 1.4rem;
+            box-shadow: 0 4px 12px rgba(0, 40, 55, 0.05);
+            transition: transform 0.15s ease, box-shadow 0.2s;
+            border: 1px solid #d4e6ed;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(0, 70, 85, 0.08);
+            border-color: #b6d6e1;
+        }
+        .card h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: #065a6b;
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .card h3 i {
+            font-style: normal;
+            background: #ccdfe7;
+            width: 1.8rem;
+            height: 1.8rem;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #0b4d5b;
+            font-weight: 600;
+        }
+        .card p {
+            font-size: 0.98rem;
+            color: #2d4c59;
+        }
+
+        /* 说明区 (场景/提示) */
+        .info-block {
+            background: #ffffff;
+            border-radius: 1.8rem;
+            padding: 2rem 1.8rem;
+            margin-bottom: 2.5rem;
+            border-left: 6px solid #2b9baa;
+            box-shadow: 0 2px 12px rgba(0, 30, 45, 0.04);
+        }
+        .info-block h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #054351;
+            margin-bottom: 1rem;
+            letter-spacing: 0.01em;
+        }
+        .info-block p {
+            margin-bottom: 1rem;
+            color: #1d3f4b;
+        }
+        .info-block p:last-child {
+            margin-bottom: 0;
+        }
+        .info-block a {
+            color: #1a7a89;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 2px solid #b6dbe3;
+            transition: border-color 0.2s;
+        }
+        .info-block a:hover {
+            border-bottom-color: #1d7b8c;
+        }
+
+        /* FAQ 摘要 */
+        .faq-summary {
+            background: #e7f2f6;
+            border-radius: 1.8rem;
+            padding: 1.8rem 1.8rem 1.4rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #c9dee7;
+        }
+        .faq-summary h2 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: #094552;
+            margin-bottom: 1.2rem;
+        }
+        .faq-item {
+            padding: 0.6rem 0 0.6rem;
+            border-bottom: 1px dashed #b6cdd8;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-q {
+            font-weight: 500;
+            color: #1a5b69;
+            margin-bottom: 0.2rem;
+        }
+        .faq-a {
+            color: #2e4f5c;
+            font-size: 0.96rem;
+        }
+
+        /* 底部链接 */
+        .footer-links {
+            text-align: center;
+            padding-top: 1.8rem;
+            border-top: 1px solid #cbdbe3;
+            margin-top: 1.2rem;
+        }
+        .footer-links p {
+            color: #2b5664;
+            font-size: 0.95rem;
+        }
+        .footer-links a {
+            color: #127483;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover {
+            color: #043f4b;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .hero { padding: 2rem 1.2rem; }
+            .hero h1 { font-size: 1.7rem; }
+            .card { padding: 1.4rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- hero 区 -->
+        <div class="hero">
+            <h1>认识 <span>华体会</span> · 快速定位服务</h1>
+            <p>一个面向信息获取与日常使用的站点，界面清晰，侧重实用。无论你首次到来还是常客，都能在这里找到熟悉的路径。</p>
+        </div>
+
+        <!-- 优势区：网格卡片 -->
+        <div class="grid-cards">
+            <div class="card">
+                <h3><i>1</i> 结构直观</h3>
+                <p>板块分区明确，从导航到内容层级一目了然。减少寻找时间，提升浏览效率。</p>
+            </div>
+            <div class="card">
+                <h3><i>2</i> 内容轻快</h3>
+                <p>以用户任务为导向，避免冗余信息。每个模块都经过整理，保留最实用的部分。</p>
+            </div>
+            <div class="card">
+                <h3><i>3</i> 访问流畅</h3>
+                <p>针对常用设备优化，页面响应迅速。无论桌面端还是移动端，体验保持一致。</p>
+            </div>
+            <div class="card">
+                <h3><i>4</i> 持续迭代</h3>
+                <p>根据使用反馈定期调整布局与内容，让平台更贴合多数人的日常需求。</p>
+            </div>
+            <div class="card">
+                <h3><i>5</i> 安全提醒</h3>
+                <p>请通过可靠渠道访问服务，留意网络环境，避免在公共设备上保存敏感信息。</p>
+            </div>
+            <div class="card">
+                <h3><i>6</i> 开放反馈</h3>
+                <p>如遇到问题或有改进建议，可通过站内联系方式与团队沟通，共同优化体验。</p>
+            </div>
+        </div>
+
+        <!-- 说明区：情景与使用提示 -->
+        <div class="info-block">
+            <h2>如何理解这个平台</h2>
+            <p>当你进入 <a href="https://pc-index-hth.com">华体会</a> 的主页时，首先看到的是经过归纳的功能入口与信息分区。它的设计初衷是帮助使用者快速判断当前位置、找到所需内容，省去不必要的搜索步骤。</p>
+            <p>例如，常用工具、资料索引、最新动态都会以卡片或列表形式集中展示。你不需要频繁切换页面，多数操作可以在同一视图下完成。如果你之前使用过类似的信息型站点，会很快适应这里的节奏。</p>
+            <p>另外，页面底部提供了相关链接与常见问题索引，方便你深入查阅细节。所有内容均保持中立、克制的表述，旨在提供真实可用的信息，而非营销话术。</p>
+        </div>
+
+        <!-- FAQ 摘要 -->
+        <div class="faq-summary">
+            <h2>常见疑问 · 摘要</h2>
+            <div class="faq-item">
+                <div class="faq-q">▸ 这个网站主要提供什么？</div>
+                <div class="faq-a">一个信息聚合与功能引导页，帮助用户快速接入各类实用模块，不涉及金融交易或敏感操作。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">▸ 是否需要注册或下载？</div>
+                <div class="faq-a">大部分内容可直接浏览，无需注册。部分交互功能可能根据使用场景给出提示，但不会强制要求下载额外软件。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">▸ 使用中有任何保障吗？</div>
+                <div class="faq-a">平台仅提供基础信息展示与导航，请自行甄别第三方内容。建议保持浏览器与系统为最新版本，以获得更好兼容性。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">▸ 移动端适配如何？</div>
+                <div class="faq-a">页面采用响应式设计，在手机和平板上会自动调整排列，确保文字清晰、按钮可触达。</div>
+            </div>
+        </div>
+
+        <!-- 底部链接（包含指向华体会的 a 标签） -->
+        <div class="footer-links">
+            <p>
+                如希望直接访问主站，可前往 <a href="https://pc-index-hth.com">华体会</a> 查看更多内容。
+                本站仅做功能介绍，所有操作请以实际页面为准。
+            </p>
+            <p style="margin-top: 0.6rem; font-size: 0.88rem; color: #3c6675;">
+                &copy; 2025 · 信息页面 · 仅供说明
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
